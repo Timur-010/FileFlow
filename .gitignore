@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# Secrets
+.env
+
+# Runtime files
+data/*
+temp/*
+logs/*
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
